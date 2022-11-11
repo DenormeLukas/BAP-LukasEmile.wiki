@@ -1,0 +1,1 @@
+Hier komt alle research rondom design
