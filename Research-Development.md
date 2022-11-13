@@ -11,7 +11,7 @@ Kinect 2
 _Electron_
 https://www.electronjs.org/ 
 
-Ik heb gekozen voor Electron. Dit ken ik vanuit onze projectweek waar we Electron gebruikten om ons project mee te maken. Dit lijkt mij een goeie optie om onze game op te maken. Het zorgt ervoor dat het project op cross-platforms kan worden gerunt. Het maakt gebruik van HTML, CSS en JavaScript. Wat het dus ook toegankelijk maakt met mijn kennis.
+Ik heb gekozen voor Electron. Dit ken ik vanuit onze projectweek waar we Electron gebruikten om ons project mee te maken. Dit lijkt mij een goeie optie om onze game op te maken. Het zorgt ervoor dat het project op cross-platforms kan worden gerunt. Het maakt het mogelijk om desktop apps te maken en maakt gebruik van HTML, CSS en JavaScript. Wat het dus ook toegankelijk maakt met mijn kennis.
 
 _Kinect 2, NodeJS library._
 https://github.com/wouterverweirder/kinect2 
