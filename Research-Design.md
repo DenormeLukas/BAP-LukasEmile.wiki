@@ -74,7 +74,17 @@ Ook droegen deze insights samen met feedback van de client over vorige succesvol
 
 > Selecteer level, omgeving, moeilijkheidsgraad
 
-> muur zelf besturen
+> Muur zelf besturen
+
+* User generated content
+> Skin maken voor karakter
+
+> Achtergrond maken voor game
+
+> zelf shape maken die aangenomen moet worden
 
 # **Design style**
+Aangezien de doelgroep van 10+ al meer matuur is op vlak van design wordt er besloten om niet met heel kinderachtige design te werken. 
+Wel wordt er nog steeds gebruik gemaakt van vibrante kleuren en ronde vormen.
 
+![character example](https://pin.it/5EhoCBE)
