@@ -5,10 +5,12 @@ Dit project draait volledig rond design voor kinderen, daarom werd er hier wat v
 Zo stuitte ik op een interessante paper (https://fundayfactory.com/media/147699/age-appropriate-game-design-for-children.pdf)
 over hoe je game experiences moet designen voor kinderen van allerlei leeftijden.
 
-**#Handige insights**
+**Handige insights**
 * Focus on one task before moving to the next
 > Levels (leveling up)
+
 > Positive progression
+
 * They love the feeling of achievement
 > Achievements
 > Positive feedback
