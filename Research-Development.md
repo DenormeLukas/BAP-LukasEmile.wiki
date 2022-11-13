@@ -1,1 +1,21 @@
-Hier komt alle research rondom development
+Om deze applicatie te bouwen ga ik van volgende technologie gebruik maken.
+
+**Hardware**
+Laptop
+Kinect 2
+
+**Stack**
+
+_Electron_
+https://www.electronjs.org/ 
+
+Ik heb gekozen voor Electron. Dit ken ik vanuit onze projectweek waar we Electron gebruikten om ons project mee te maken. Dit lijkt mij een goeie optie om onze game op te maken. Het zorgt ervoor dat het project op cross-platforms kan worden gerunt. Het maakt gebruik van HTML, CSS en JavaScript. Wat het dus ook toegankelijk maakt met mijn kennis.
+
+_Kinect 2, NodeJS library._
+https://github.com/wouterverweirder/kinect2 
+
+Na het researchen van de Kinect 2, de SDK en alle mogelijkheden. Stuitte ik op een library gemaakt door de enige echte Wouter Verweirder. Deze library maakt het mogelijk om de Kinect 2 te gebruiken in Node.js en Electron apps. Perfect dus voor dit project. 
+
+
+
+
