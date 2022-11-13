@@ -3,6 +3,7 @@ Om deze applicatie te bouwen ga ik van volgende technologie gebruik maken.
 **Hardware**
 
 Laptop
+
 Kinect 2
 
 **Stack**
