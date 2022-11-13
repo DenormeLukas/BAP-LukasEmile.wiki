@@ -37,9 +37,13 @@ over hoe je game experiences moet designen voor kinderen van allerlei leeftijden
 
 ## **Feature analysis**
 Aan de hand van bovenstaande insights werd er gebrainstormd rond verschillende mogelijke features voor de installatie.
-Er werd ook al met de client gesproken over welke vorige installaties het goed deden met het publiek en zo kwamen er een aantal richtlijnen naar voor.
+Ook droegen deze insights samen met feedback van de client over vorige succesvolle installaties bij aan enkele design principles.
 
-
+### Design principles
+* De installatie/het spel moet uitdagend zijn.
+* Multiplayer is geen must maar samen beleven wel!
+* Digitale en fysieke wereld samenbrengen aan de hand van beweging.
+* De installatie moet gebruiksvriendelijk en robuust zijn.
 
 
 
