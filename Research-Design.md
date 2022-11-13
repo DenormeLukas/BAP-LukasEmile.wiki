@@ -48,9 +48,23 @@ Ook droegen deze insights samen met feedback van de client over vorige succesvol
 
 
 ### Possible features
+* Mixed reality
+> Karakter besturen door zelf te bewegen
+> Installatie toont de muur in het echt adhv van lichtjes op de grond
+> misschien VR mogelijkheid
 
+* Multiplayer/samen beleven
+> Verschillende gamemodes (1V1, 1V1V1)
+> highscore
+> foto nemen tijdens het spelen
+> mogelijkheid om resultaten te delen/ op te slaan
 
-
+* Player in control
+> Users karakter laten customizen
+> Karakter laten kiezen
+> Zelf een pose kiezen die aangenomen moet worden
+> Selecteer level, omgeving, moeilijkheidsgraad
+> muur zelf besturen
 
 # **Design style**
 
