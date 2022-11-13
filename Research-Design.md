@@ -35,7 +35,7 @@ over hoe je game experiences moet designen voor kinderen van allerlei leeftijden
 
 > Showing what has to be done
 
-# **Feature analysis**
+## **Feature analysis**
 Aan de hand van bovenstaande insights werd er gebrainstormd rond verschillende mogelijke features voor de installatie.
 Er werd ook al met de client gesproken over welke vorige installaties het goed deden met het publiek en zo kwamen er een aantal richtlijnen naar voor.
 
