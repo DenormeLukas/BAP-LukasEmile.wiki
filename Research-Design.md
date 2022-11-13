@@ -44,6 +44,10 @@ Ook droegen deze insights samen met feedback van de client over vorige succesvol
 * Multiplayer is geen must maar samen beleven wel!
 * Digitale en fysieke wereld samenbrengen aan de hand van beweging.
 * De installatie moet gebruiksvriendelijk en robuust zijn.
+* De gebruiker moet controle hebben.
+
+
+### Possible features
 
 
 
