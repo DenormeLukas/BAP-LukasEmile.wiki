@@ -1,5 +1,7 @@
 Dit project draait volledig rond design voor kinderen, daarom werd er hier wat verder onderzoek over gedaan.
 
+
+
 Zo stuitte ik op een interessante paper (https://fundayfactory.com/media/147699/age-appropriate-game-design-for-children.pdf)
 over hoe je game experiences moet designen voor allerlei
 
