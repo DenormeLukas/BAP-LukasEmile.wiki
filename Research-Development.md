@@ -18,6 +18,9 @@ https://github.com/wouterverweirder/kinect2
 
 Na het researchen van de Kinect 2, de SDK en alle mogelijkheden. Stuitte ik op een library gemaakt door de enige echte Wouter Verweirder. Deze library maakt het mogelijk om de Kinect 2 te gebruiken in Node.js en Electron apps. Perfect dus voor dit project. 
 
+_Strapi_
+https://strapi.io
 
+Strapi is een open-source headless CMS. Een headless CMS is een Backend Content Management System (CMS) die het mogelijk maakt om content te verkrijgen, posten en aanpassen via de RESTful API. Het is 100% Javascript en dus een goede keuze voor dit project.
 
 
