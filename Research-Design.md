@@ -87,4 +87,6 @@ Ook droegen deze insights samen met feedback van de client over vorige succesvol
 Aangezien de doelgroep van 10+ al meer matuur is op vlak van design wordt er besloten om niet met heel kinderachtige design te werken. 
 Wel wordt er nog steeds gebruik gemaakt van vibrante kleuren en ronde vormen.
 
+De bestuurbare karakters worden gemaakt aan de hand van joints daarom wordt er gewerkt met heel simpele figuren die makkelijk hun armen en benen kunnen bewegen.
+
 ![character example](https://pin.it/5EhoCBE)
