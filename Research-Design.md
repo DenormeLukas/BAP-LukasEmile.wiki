@@ -13,17 +13,25 @@ over hoe je game experiences moet designen voor kinderen van allerlei leeftijden
 
 * They love the feeling of achievement
 > Achievements
+
 > Positive feedback
 * They like to be in control
+
 > Provide the users with options and choices
->> Landscape select
->> Character select
->> Difficulty select
+
+> Landscape select
+
+> Character select
+
+> Difficulty select
+
 * Felicitate proud moments.
 > High scores
+
 > Share results
 * Users like using strategies for coming tasks
 > Countdown
+
 > Showing what has to be done
 
 
