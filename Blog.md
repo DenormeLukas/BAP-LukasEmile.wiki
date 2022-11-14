@@ -9,13 +9,13 @@ Na dit gesprek zijn we aan de slag gaan met een eerste brainstorm sessie. We bes
 Na de brainstorm sessie kwamen we op ons ruw concept. We kiezen ervoor om een game te maken, "Hole in the wall".
 
 
-_Doelgroep:_
+### _Doelgroep:_
 
 We mikken op kinderen rond de 10 jaar. op deze manier kunnen we een iets ‘volwassenere’ stijl gebruiken. De bedoeling is wel dat het spel accessible is voor alle leeftijden.  Daarom kiezen we ervoor om heel makkelijke controls te gebruiken aka je eigen lichaam bewegen
 
 Zo kunnen jongere kinderen ook deelnemen aan het spel maar ook de oudere begeleiders van kinderen die misschien niet zo digitaal vaardig zijn
 
-_Concept:_
+### _Concept:_
 
 We maken het principe van “Hole in the Wall”. Hierbij komt er een muur af op de speler. Op deze muur is een bepaalde pose uitgesneden. De speler dient de juiste pose aan te nemen om zo door de muur te kunnen.
 
@@ -30,20 +30,24 @@ Tenslotte deden we elk de nodige research naar onze verantwoordelijkheden binnen
 Dit goten we samen in een korte pitch, die we maandag aan onze klasgenoten tonen. Met die feedback kunnen we het concept dan verfijnen.
 
 # **Ma 14/11**
-We starten week 2 met een algemene feedbackronde, ieder team werd gevraagd om tegen maandag een pitchdeck voor te bereiden met hun huidige concept(en), deze pitches werden vervolgens afgetoetst aan onze peers.
+We starten week 2 met een algemene feedbackronde, ieder team werd gevraagd om tegen maandag een pitch deck voor te bereiden met hun huidige concept(en), deze pitches werden vervolgens afgetoetst aan onze peers.
 
-Dankzij dit pitchmoment was het mogelijk om ons concept nog eens af te toetsen voor we een finale versie maken die naar de klant verstuurd wordt.
+Dankzij dit pitch moment was het mogelijk om ons concept nog eens af te toetsen voor we een finale versie maken die naar de klant verstuurd wordt.
 
-het concept van ons team werd bij de peers goed ontvangen dankzij de duidelijke presentatie, hieronder worden de voornaamste feedbackpunten opgelijst.
+het concept van ons team werd bij de peers goed ontvangen dankzij de duidelijke presentatie, hieronder worden de voornaamste feedback punten opgelijst.
 
-Veel terugkomende feedback
-- er werd wat teveel content opgenoemd zonder een duidelijke mvp
-- —> oplossing vertel eerst wat je mvp is, de andere features kan je ook wel verwoorden maar met de melding erbij dat deze features bijzaak zijn en pas na de mvp worden toegevoegd
+### _Feedback:_
 
--teveel content maak een mvp
-- idk idk idk
+* Zorg dat jullie niet te veel features hebben.
+* Maak het project niet te groot en haalbaar.
+* Zorg er voor dat er duidelijke levels zijn met verschillende moeilijkheden.
 
-Be sure to make multiple levels with increasing difficulty
--> dit is een feature die we al hadden, maar deze kwam niet zo goed over in de presentatie dit hebben we uiteindelijk aangepast in de final pitch
+### _Oplossingen:_
 
-Uiteindelijk werden bovenstaande puntjes verwerkt in een nieuwe pitchdeck die de klant deze avond ontvangt. 
+* Het overlopen van alle mogelijke features zorgde ervoor dat ons project gigantisch groot leek terwijl veel van deze features als extra beschouwd werden. Daarom besloten we om in de finale pitch deck eerst onze MVP voor te stellen. Dit is ons concept met enkel de features die we zeker aanwezig willen hebben.
+
+* Dankzij het opstellen van een MVP konden we onze main en extra content mooi scheiden van elkaar waardoor we ons project in haalbare stukken kunnen opdelen.
+
+* Het hebben van levels en moeilijkheidsgraden was al voorzien in ons project maar dit kwam blijkbaar niet duidelijk genoeg naar voor, daarom besloten we om dit nog eens beter te verduidelijken in de finale pitch.
+
+Uiteindelijk werd er aan de hand van de verkregen feedback en bedachte oplossingen een finale pitch deck opgesteld die de klant ontvangt als eerste conceptvoorstel.
