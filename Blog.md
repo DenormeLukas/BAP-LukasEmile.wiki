@@ -1,4 +1,4 @@
-**Week 07/11**
+# **Week 07/11**
 
 Tijdens deze eerste week hebben we al het voorbereidend werk verricht.
 
