@@ -1,3 +1,7 @@
-**Emile** focust op alles wat met **design en ontwerp** te maken heeft.
+# **Emile**:
 
-**Lukas** zal instaan voor het **development** gedeelte.
+Focust op alles wat met **design en ontwerp** te maken heeft.
+
+# **Lukas**:
+
+Zal instaan voor het **development** gedeelte.
