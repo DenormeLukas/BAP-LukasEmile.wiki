@@ -30,3 +30,20 @@ Tenslotte deden we elk de nodige research naar onze verantwoordelijkheden binnen
 Dit goten we samen in een korte pitch, die we maandag aan onze klasgenoten tonen. Met die feedback kunnen we het concept dan verfijnen.
 
 # **Ma 14/11**
+We starten week 2 met een algemene feedbackronde, ieder team werd gevraagd om tegen maandag een pitchdeck voor te bereiden met hun huidige concept(en), deze pitches werden vervolgens afgetoetst aan onze peers.
+
+Dankzij dit pitchmoment was het mogelijk om ons concept nog eens af te toetsen voor we een finale versie maken die naar de klant verstuurd wordt.
+
+het concept van ons team werd bij de peers goed ontvangen dankzij de duidelijke presentatie, hieronder worden de voornaamste feedbackpunten opgelijst.
+
+Veel terugkomende feedback
+- er werd wat teveel content opgenoemd zonder een duidelijke mvp
+- —> oplossing vertel eerst wat je mvp is, de andere features kan je ook wel verwoorden maar met de melding erbij dat deze features bijzaak zijn en pas na de mvp worden toegevoegd
+
+-teveel content maak een mvp
+- idk idk idk
+
+Be sure to make multiple levels with increasing difficulty
+-> dit is een feature die we al hadden, maar deze kwam niet zo goed over in de presentatie dit hebben we uiteindelijk aangepast in de final pitch
+
+Uiteindelijk werden bovenstaande puntjes verwerkt in een nieuwe pitchdeck die de klant deze avond ontvangt. 
