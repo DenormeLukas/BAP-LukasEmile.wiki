@@ -28,3 +28,5 @@ De speler(s) kunnen kiezen met hoeveel ze spelen, dit zou dan invloed hebben op 
 
 Tenslotte deden we elk de nodige research naar onze verantwoordelijkheden binnen dit project. Emile deed onderzoek naar stijl mogelijkheden en inspiratie. Lukas deed dan weer onderzoek naar de mogelijke technologie die we kunnen gebruiken.
 Dit goten we samen in een korte pitch, die we maandag aan onze klasgenoten tonen. Met die feedback kunnen we het concept dan verfijnen.
+
+# **Ma 14/11**
