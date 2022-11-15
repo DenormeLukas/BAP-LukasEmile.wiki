@@ -1,14 +1,6 @@
 Om deze applicatie te bouwen ga ik van volgende technologie gebruik maken.
 
-
-# **Hardware**
-
-Laptop,
-Kinect 2
-
-
-
-# Eerste Research
+# Kinect + Electron
 
 ## _Electron_
 
@@ -32,10 +24,16 @@ We hebben een backend nodig om scores bij te houden. De scores worden dan getoon
 ***
 
 
-# Verdere Research
+# Unity
 
 Na de les Unity begon ik me af te vragen of het mogelijk zou zijn ons BAP met Unity te maken. Het lijkt een logischere keuze om een game mee te maken.
 
-Dit lijkt echter niet mogelijk met MacOS, dit wordt hopelijk op consult duidelijk.
+De Kinect werkt enkel op Windows Unity. Ik zal dus een andere oplossing voor body tracking moeten zoeken.
+
+_Unity Mars_
+
+Mixed and Augmented Reality Studio (MARS) is een Unity-extensie die nieuwe functionaliteit toevoegt ter ondersteuning van het maken van augmented en mixed reality-content.
+
+MARS is een Unity-extensie en een reeks bijbehorende apps die de mogelijkheid bieden om objecten en gebeurtenissen uit de echte wereld aan te pakken als GameObjects. Het wordt geleverd met een nieuwe gebruikersinterface en bedieningselementen voor deze dynamische inhoud. MARS bevat een geheel nieuwe simulatiemodus waarmee u uw inhoud kunt testen in verschillende mockups uit de echte wereld met een ongelooflijk korte iteratietijd, en waarmee u inhoud kunt schrijven in de context van een echte omgeving.
 
 
