@@ -30,7 +30,7 @@ Na de les Unity begon ik me af te vragen of het mogelijk zou zijn ons BAP met Un
 
 De Kinect werkt enkel op Windows Unity. Ik zal dus een andere oplossing voor body tracking moeten zoeken.
 
-_Unity Mars_
+## _Unity Mars_
 
 Mixed and Augmented Reality Studio (MARS) is een Unity-extensie die nieuwe functionaliteit toevoegt ter ondersteuning van het maken van augmented en mixed reality-content.
 
