@@ -13,7 +13,7 @@ die meer uitleg gaf over het designen voor jonge kinderen.
 
 
 
-## **Handige insights**
+### **Handige insights**
 * Focus on one task before moving to the next
 > Levels (leveling up)
 
