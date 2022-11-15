@@ -7,7 +7,8 @@ Laptop,
 Kinect 2
 
 
-# **Stack**
+
+# Eerste Research
 
 ## _Electron_
 
@@ -28,5 +29,13 @@ https://strapi.io
 Strapi is een open-source headless CMS. Een headless CMS is een Backend Content Management System (CMS) die het mogelijk maakt om content te verkrijgen, posten en aanpassen via de RESTful API. Het is 100% Javascript en dus een goede keuze voor dit project.
 
 We hebben een backend nodig om scores bij te houden. De scores worden dan getoond en motiveert kinderen om elkaars highscore te verbreken. Eventueel zelf de beste van de dag te worden!
+***
+
+
+# Verdere Research
+
+Na de les Unity begon ik me af te vragen of het mogelijk zou zijn ons BAP met Unity te maken. Het lijkt een logischere keuze om een game mee te maken.
+
+Dit lijkt echter niet mogelijk met MacOS, dit wordt hopelijk op consult duidelijk.
 
 
