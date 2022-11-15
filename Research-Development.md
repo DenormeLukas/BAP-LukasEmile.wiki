@@ -36,4 +36,6 @@ Mixed and Augmented Reality Studio (MARS) is een Unity-extensie die nieuwe funct
 
 MARS is een Unity-extensie en een reeks bijbehorende apps die de mogelijkheid bieden om objecten en gebeurtenissen uit de echte wereld aan te pakken als GameObjects. Het wordt geleverd met een nieuwe gebruikersinterface en bedieningselementen voor deze dynamische inhoud. MARS bevat een geheel nieuwe simulatiemodus waarmee u uw inhoud kunt testen in verschillende mockups uit de echte wereld met een ongelooflijk korte iteratietijd, en waarmee u inhoud kunt schrijven in de context van een echte omgeving.
 
+_Dit is helaas betalend._
+
 
