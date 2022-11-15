@@ -46,7 +46,7 @@ die meer uitleg gaf over het designen voor jonge kinderen.
 Aan de hand van bovenstaande insights werd er gebrainstormd rond verschillende mogelijke features voor de installatie.
 Ook droegen deze insights samen met feedback van de client over vorige succesvolle installaties bij aan enkele design principles.
 
-## Design principles
+### Design principles
 * De installatie/het spel moet uitdagend zijn.
 * Multiplayer is geen must maar samen beleven wel!
 * Digitale en fysieke wereld samenbrengen aan de hand van beweging.
@@ -54,7 +54,7 @@ Ook droegen deze insights samen met feedback van de client over vorige succesvol
 * De gebruiker moet controle hebben.
 
 
-## Possible features
+### Possible features
 * Mixed reality
 > Karakter besturen door zelf te bewegen
 
