@@ -90,7 +90,7 @@ Ook droegen deze insights samen met feedback van de client over vorige succesvol
 
 > zelf shape maken die aangenomen moet worden
 
-# **Design style**
+##  **Design style**
 Het is de bedoeling dat de stijl simpel maar leuk blijft, er zal vooral gewerkt worden met 3d karakters en omgevingen.
 Ook de UI en besturingen worden zo simpel en overzichtelijk mogelijk gehouden. Uiteraard moet het spel nog steeds aantrekkelijk blijven waardoor er besloten werd om gebruik te maken van felle kleuren en afgeronde vormen. 
 
@@ -100,7 +100,7 @@ De bestuurbare karakters worden zo simpel mogelijk opgebouwd om zo een makkelijk
 
 ![Character example](https://i.pinimg.com/564x/29/2d/5b/292d5b77520bde6fdddac74dc5495783.jpg)
 
-# **Concept abstract**
+##  **Concept abstract**
 Aan de hand van research, feedback van de klant en bovenstaande design principles werd er een abstract concept opgebouwd.
 
 Het concept van de installatie draait rond het bekende T.V programma "Hole in the wall." Hier komt er een muur af op de deelnemers, uit deze muur is er een vorm gesneden waar de deelnemers moeten door zien te passen door de houding van de cutout aan te nemen.
