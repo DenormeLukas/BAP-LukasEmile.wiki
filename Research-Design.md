@@ -1,10 +1,10 @@
 # **Design research week 7/11**
 
-## Doelgroep:
+## Doelgroep
 Onze doelgroep omvat vooral kinderen rond de 10 jaar maar ook hun begeleiders of jongere kinderen. Daarom besluiten we om een iets meer 'volwassen' stijl te gebruiken. Aangezien het de bedoeling is dat de installatie accessible is voor mensen van alle leeftijden wordt er besloten om gebruik te maken van een simpele UI en heel makkelijke controls zoals je eigen lichaam bewegen om een karakter te bewegen.
 
 
-## Game design for children:
+## Game design for children
 Aangezien dit project vooral jonge kinderen moet bereiken werd et wat onderzoek gedaan naar hoe je geschikt games kan ontwerpen voor kinderen van verschillende leeftijden.
 
 
