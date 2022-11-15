@@ -1,10 +1,10 @@
 # **Design research week 7/11**
 
-### Doelgroep:
+## Doelgroep:
 Onze doelgroep omvat vooral kinderen rond de 10 jaar maar ook hun begeleiders of jongere kinderen. Daarom besluiten we om een iets meer 'volwassen' stijl te gebruiken. Aangezien het de bedoeling is dat de installatie accessible is voor mensen van alle leeftijden wordt er besloten om gebruik te maken van een simpele UI en heel makkelijke controls zoals je eigen lichaam bewegen om een karakter te bewegen.
 
 
-### Game design for children:
+## Game design for children:
 Aangezien dit project vooral jonge kinderen moet bereiken werd et wat onderzoek gedaan naar hoe je geschikt games kan ontwerpen voor kinderen van verschillende leeftijden.
 
 
@@ -46,7 +46,7 @@ die meer uitleg gaf over het designen voor jonge kinderen.
 Aan de hand van bovenstaande insights werd er gebrainstormd rond verschillende mogelijke features voor de installatie.
 Ook droegen deze insights samen met feedback van de client over vorige succesvolle installaties bij aan enkele design principles.
 
-### Design principles
+## Design principles
 * De installatie/het spel moet uitdagend zijn.
 * Multiplayer is geen must maar samen beleven wel!
 * Digitale en fysieke wereld samenbrengen aan de hand van beweging.
@@ -54,7 +54,7 @@ Ook droegen deze insights samen met feedback van de client over vorige succesvol
 * De gebruiker moet controle hebben.
 
 
-### Possible features
+## Possible features
 * Mixed reality
 > Karakter besturen door zelf te bewegen
 
