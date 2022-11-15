@@ -1,7 +1,7 @@
-# **Design research**
+# **Design research 7/11-14/11**
 
 ### Doelgroep:
-Onze doelgroep bevat vooral kinderen rond de 10 jaar maar ook hun begeleiders of jongere kinderen. Daarom besluiten we om een iets meer 'volwassen' stijl te gebruiken. Aangezien het de bedoeling is dat de installatie accessible is voor mensen van alle leeftijden wordt er besloten om gebruik te maken van een simpele UI en heel makkelijke controls zoals je eigen lichaam bewegen om een karakter te bewegen.
+Onze doelgroep omvat vooral kinderen rond de 10 jaar maar ook hun begeleiders of jongere kinderen. Daarom besluiten we om een iets meer 'volwassen' stijl te gebruiken. Aangezien het de bedoeling is dat de installatie accessible is voor mensen van alle leeftijden wordt er besloten om gebruik te maken van een simpele UI en heel makkelijke controls zoals je eigen lichaam bewegen om een karakter te bewegen.
 
 
 ### Game design for children:
@@ -99,3 +99,13 @@ Het is wel de bedoeling dat deze de game/installatie performant genoeg is waardo
 De bestuurbare karakters worden zo simpel mogelijk opgebouwd om zo een makkelijk bestuurbaar karakter te maken aan de hand van rigging en motion tracking. Hiervoor wordt er aan de design kant verder onderzoek gedaan naar rigging b.v [Mixamo](https://www.mixamo.com/#/).
 
 ![Character example](https://i.pinimg.com/564x/29/2d/5b/292d5b77520bde6fdddac74dc5495783.jpg)
+
+# **Concept abstract**
+Aan de hand van research, feedback van de klant en bovenstaande design principles werd er een abstract concept opgebouwd.
+
+Het concept van de installatie draait rond het bekende T.V programma "Hole in the wall." Hier komt er een muur af op de deelnemers, uit deze muur is er een vorm gesneden waar de deelnemers moeten door zien te passen door de houding van de cutout aan te nemen.
+
+Dit willen we nabootsen aan de hand van motion tracking, zo kan een bestuurder van de installatie het digitale karakter bewegen om zo door de verschillende levels te raken.
+
+
+
