@@ -51,3 +51,24 @@ het concept van ons team werd bij de peers goed ontvangen dankzij de duidelijke 
 * Het hebben van levels en moeilijkheidsgraden was al voorzien in ons project maar dit kwam blijkbaar niet duidelijk genoeg naar voor, daarom besloten we om dit nog eens beter te verduidelijken in de finale pitch.
 
 Uiteindelijk werd er aan de hand van de verkregen feedback en bedachte oplossingen een finale pitch deck opgesteld die de klant ontvangt als eerste conceptvoorstel.
+
+# **Di 15/11**
+
+We begonnen de dag meet het doorsturen van onze pitchdeck naar de klant ter voorbereiding van ons gesprek morgen. Vandaag stond ook een gesprek met onze coach op de planning, waar we de nodige voorbereidingen voor deden.
+
+Er werden gerichtere design keuzes en onderzoeken gedaan. Hierbij moest de 'ruwe' stijl concreter worden gemaakt. Dit deden we met inspiratiebronnen als "Just Dance" for Kinect. 
+
+Na het nader bepalen van de stijl werd er een flow bedacht. Deze flow moest duiding brengen binnen het project. We maakten een logische flow voor de speler. Deze flow was ons vertrekpunt bij het maken van wireframes. De wireframes brachten dan weer meer duidelijkheid over een mogelijke layout en UI.
+
+Op development vlak werden ook enkele paden bewandeld. Het leek ons logischer om met Unity te werken voor het ontwikkelen van onze game. Er werd dus research gedaan rond Unity en de verschillende mogelijkheden. Er werd gekeken naar allerlei manieren om aan body tracking te doen binnen Unity. Deze worden opgesomd in de Development Research Wiki. 
+
+Met deze informatie gingen we naar het coachingmoment.
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4Qw4izG59ENBQITZpnFJBmbw42HLF3iH2l6q1IEFl44Bw87tJessAoiv9mabXllOZOMs&usqp=CAU)
+
+### _Feedback:_
+
+
+
+### _Oplossingen:_
+
