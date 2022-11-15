@@ -63,12 +63,15 @@ Na het nader bepalen van de stijl werd er een flow bedacht. Deze flow moest duid
 Op development vlak werden ook enkele paden bewandeld. Het leek ons logischer om met Unity te werken voor het ontwikkelen van onze game. Er werd dus research gedaan rond Unity en de verschillende mogelijkheden. Er werd gekeken naar allerlei manieren om aan body tracking te doen binnen Unity. Deze worden opgesomd in de Development Research Wiki. 
 
 Met deze informatie gingen we naar het coachingmoment.
+Er werden eerst enkele afspraken gemaakt ivm toekomstige coaching gesprekken, data werd ook vastgelegd.
 
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4Qw4izG59ENBQITZpnFJBmbw42HLF3iH2l6q1IEFl44Bw87tJessAoiv9mabXllOZOMs&usqp=CAU)
+### _Coachingmoment:_
 
-### _Feedback:_
+Er werd ons duidelijk gemaakt dat we bepaalde materialen of software aan de klant mochten vragen. Dit zal in de toekomst handig zijn voor bepaalde hardware/software
+
+Wel werd ons aangeraden eerst grondig onderzoek te doen om onze materiaal verzoeken te onderbouwen. 
+
+Tot slot werden nog enkele tips meegegeven rond het testen van verschillende opties en het exploreren van gelijkaardige games/projecten om inspiratie uit te halen.
 
 
-
-### _Oplossingen:_
 
