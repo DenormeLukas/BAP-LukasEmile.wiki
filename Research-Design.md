@@ -98,4 +98,4 @@ Het is wel de bedoeling dat deze de game/installatie performant genoeg is waardo
 
 De bestuurbare karakters worden zo simpel mogelijk opgebouwd om zo een makkelijk bestuurbaar karakter te maken aan de hand van rigging en motion tracking. Hiervoor wordt er aan de design kant verder onderzoek gedaan naar rigging b.v [Mixamo](https://www.mixamo.com/#/).
 
-![character example](https://pin.it/5EhoCBE)
+![Character example](https://i.pinimg.com/564x/29/2d/5b/292d5b77520bde6fdddac74dc5495783.jpg)
