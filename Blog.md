@@ -73,5 +73,5 @@ Wel werd ons aangeraden eerst grondig onderzoek te doen om onze materiaal verzoe
 
 Tot slot werden nog enkele tips meegegeven rond het testen van verschillende opties en het exploreren van gelijkaardige games/projecten om inspiratie uit te halen.
 
-
+Na het coaching gesprek maakten we nog wat afspraken onder elkaar om het gesprek met de klant van morgen voor te bereiden.
 
