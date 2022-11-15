@@ -1,12 +1,11 @@
 # **Design research**
 
 ### Doelgroep:
-We mikken op kinderen rond de 10 jaar. op deze manier kunnen we een iets ‘volwassenere’ stijl gebruiken. De bedoeling is wel dat het spel accessible is voor alle leeftijden.   Daarom kiezen we ervoor om een simpele UI en heel makkelijke controls te gebruiken zoals je eigen lichaam bewegen om een karakter te bewegen.
+Onze doelgroep bevat vooral kinderen rond de 10 jaar maar ook hun begeleiders of jongere kinderen. Daarom besluiten we om een iets meer 'volwassen' stijl te gebruiken. Aangezien het de bedoeling is dat de installatie accessible is voor mensen van alle leeftijden wordt er besloten om gebruik te maken van een simpele UI en heel makkelijke controls zoals je eigen lichaam bewegen om een karakter te bewegen.
 
-Op deze manier kunnen jongere kinderen ook deelnemen aan het spel maar ook de oudere begeleiders van kinderen die misschien niet zo digitaal vaardig zijn.
 
 ### Game design for children:
-Aangezien dit project jonge kinderen moet bereiken werd et wat onderzoek gedaan naar hoe je geschikt games kan designen voor verschillende leeftijden.
+Aangezien dit project vooral jonge kinderen moet bereiken werd et wat onderzoek gedaan naar hoe je geschikt games kan ontwerpen voor kinderen van verschillende leeftijden.
 
 
 Zo stuitte ik op een interessante paper (https://fundayfactory.com/media/147699/age-appropriate-game-design-for-children.pdf)
@@ -92,9 +91,11 @@ Ook droegen deze insights samen met feedback van de client over vorige succesvol
 > zelf shape maken die aangenomen moet worden
 
 # **Design style**
-Aangezien de doelgroep van 10+ al meer matuur is op vlak van design wordt er besloten om niet met heel kinderachtige design te werken. 
-Wel wordt er nog steeds gebruik gemaakt van vibrante kleuren en ronde vormen.
+Het is de bedoeling dat de stijl simpel maar leuk blijft, er zal vooral gewerkt worden met 3d karakters en omgevingen.
+Ook de UI en besturingen worden zo simpel en overzichtelijk mogelijk gehouden. Uiteraard moet het spel nog steeds aantrekkelijk blijven waardoor er besloten werd om gebruik te maken van felle kleuren en afgeronde vormen. 
 
-De bestuurbare karakters worden gemaakt aan de hand van joints daarom wordt er gewerkt met heel simpele figuren die makkelijk hun armen en benen kunnen bewegen.
+Het is wel de bedoeling dat deze de game/installatie performant genoeg is waardoor de ronde vormen niet volledig rond kunnen ogen.
+
+De bestuurbare karakters worden zo simpel mogelijk opgebouwd om zo een makkelijk bestuurbaar karakter te maken aan de hand van rigging en motion tracking. Hiervoor wordt er aan de design kant verder onderzoek gedaan naar rigging b.v [Mixamo](https://www.mixamo.com/#/).
 
 ![character example](https://pin.it/5EhoCBE)
