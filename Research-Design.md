@@ -107,5 +107,6 @@ Het concept van de installatie draait rond het bekende T.V programma "Hole in th
 
 Dit willen we nabootsen aan de hand van motion tracking, zo kan een bestuurder van de installatie het digitale karakter bewegen om zo door de verschillende levels te raken.
 
+# **Design research week 14/11**
 
 
