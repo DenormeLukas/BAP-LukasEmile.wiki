@@ -1,10 +1,18 @@
 # **Design research**
-Dit project draait volledig rond design voor kinderen, daarom werd er hier wat verder onderzoek over gedaan.
 
+### Doelgroep:
+We mikken op kinderen rond de 10 jaar. op deze manier kunnen we een iets ‘volwassenere’ stijl gebruiken. De bedoeling is wel dat het spel accessible is voor alle leeftijden.   Daarom kiezen we ervoor om een simpele UI en heel makkelijke controls te gebruiken zoals je eigen lichaam bewegen om een karakter te bewegen.
+
+Op deze manier kunnen jongere kinderen ook deelnemen aan het spel maar ook de oudere begeleiders van kinderen die misschien niet zo digitaal vaardig zijn.
+
+### Game design for children:
+Aangezien dit project jonge kinderen moet bereiken werd et wat onderzoek gedaan naar hoe je geschikt games kan designen voor verschillende leeftijden.
 
 
 Zo stuitte ik op een interessante paper (https://fundayfactory.com/media/147699/age-appropriate-game-design-for-children.pdf)
-over hoe je game experiences moet designen voor kinderen van allerlei leeftijden.
+die meer uitleg gaf over het designen voor jonge kinderen.
+
+
 
 ## **Handige insights**
 * Focus on one task before moving to the next
