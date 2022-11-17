@@ -55,6 +55,15 @@ Ik vond als eerste een [project](https://github.com/digital-standard/ThreeDPoseU
 
 ## Unity MARS
 
+Zoals eerder vermeld is Unity MARS betalend. Ik startte echter de 45-day trial om wat experimenten uit te voeren. Ik las me eerst wat in op de mogelijkheden. 
+
+Het werd al snel duidelijk dat ik voor de live body tracking, gebruik zou moeten maken van ARkit, een augmented reality tool van Apple. Je kon op die manier dus filters voor snapchat etc maken. De body/face tracking van Unity Mars is dus voornamelijk gericht op het manipuleren van camera input van een Iphone. 
+
+Ik vond dus ook geen enkel voorbeeld waarin Unity Mars werd gebruikt voor een game.
+
+Voor het maken van een game met body tracking is Unity Mars geen juiste keuze.
+
+## Kinect
 
 
 
