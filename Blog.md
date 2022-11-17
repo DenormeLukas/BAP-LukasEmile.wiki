@@ -83,5 +83,6 @@ Lukas testte vandaag 2 verschillende methoden uit. Unity Mars en Barracuda. Uitg
 
 De kinect zal morgen worden getest. We hebben hiervoor een Kinect 2 en een Windows PC nodig, die we morgen op school mogen afhalen.
 
-Emile maakte enkele eerste experimenten in Blender die dan door Lukas in Unity werden geïmporteerd en getest.
+Na het coaching moment ging Emile aan de slag met blender en Mixamo, er werd een test scene gemaakt om te zien hoe vlot een blender model gebruikt kan worden in unity. Dit zorgde voor weinig verrassingen aangezien dit redelijk vlot verliep, er moet wel nog een oplossing gevonden worden om de juiste lighting van blender over te kunnen zetten naar unity aangezien unity een eigen meer performante manier heeft voor lighting.
 
+Er werd ook onderzoek gedaan naar hoe je een karakter kan riggen, dit is een redelijk moeilijk process waardoor Wouter aanhaalde om Mixamo eens te bekijken. Dit is een adobe software waar je een eigen 3d model kan uploaden om zo automatisch gerigged te worden en uiteindelijk weer te importeren in je blender project. Na een aantal tests lijkt dit wel een goede software om verder te gebruiken, dit zal wel nog afhangen van hoe we de motion capture zullen verbinden met het 3d model.
