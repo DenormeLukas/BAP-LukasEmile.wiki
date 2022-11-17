@@ -110,4 +110,9 @@ Dit willen we nabootsen aan de hand van motion tracking, zo kan een bestuurder v
 
 # **Design research week 14/11**
 
+Bepalen thema/stijl (mood en styleboard)
+Opmaken flow content en wireframes
+Blender + unity (scene)
+blender + mixamo (characters)
+
 
