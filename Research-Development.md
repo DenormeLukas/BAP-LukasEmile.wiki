@@ -42,6 +42,23 @@ _Dit is betalend._
 
 https://www.stereolabs.com/docs/get-started-with-zed/
 
+Ik besloot dus om toch met Unity te gaan werken omwille van de vele voordelen op vlak van game-development. Ik moest echter nog het body-track 'probleem' zien op te lossen.
+
+
+# Unity Body Track Research
+
+## Barracuda
+
+Na consult met onze coach bleek dat het lenen van een Kinect en Windows PC een mogelijkheid was. Ook eventuele kosten, als die voor Unity Mars, zijn mogelijk. Dit gaf mij dus terug ruimte om deze methodes verder te onderzoeken.
+
+Ik vond als eerste een [project](https://github.com/digital-standard/ThreeDPoseUnityBarracuda) met Barracuda, die 3D poses kan tracken en een character die laat na doen. Dit is echter een ouder project. Ik had enkele bugs in mijn nieuwere Unity-versie. Met behulp mensen die gelijkaardige problemen hadden kon ik deze bugs oplossen en kreeg ik het project werkende. Het lukte om met de webcambeelden een character in-game te besturen. Het grote nadeel is dat deze methode niet performant is en dus geen ideale optie voor dit project.
+
+## Unity MARS
+
+
+
+
+
 
 
 
