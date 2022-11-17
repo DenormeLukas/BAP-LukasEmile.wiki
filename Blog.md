@@ -77,12 +77,12 @@ Na het coaching gesprek maakten we nog wat afspraken onder elkaar om het gesprek
 
 # **Woe 16/11**
 
-Met de feedback van onze coach wisten we elk wat ons te doen stond. Lukas zet zich volledig in op het researchen van verschillende body track methodes. De bedoeling was om hier een onderbouwde keuze in te maken om zo een kostenplaatje te kunnen berekenen voor dit project.
+Na de feedback van onze client wisten we elk wat ons te doen stond. Emile werkt de stijl en flow van de game verder uit terwijl Lukas zich volledig inzet op het researchen van verschillende body track methodes. De bedoeling was om hier een onderbouwde keuze in te maken om zo een kostenplaatje te kunnen berekenen voor dit project.
 
 Lukas testte vandaag 2 verschillende methoden uit. Unity Mars en Barracuda. Uitgebreid onderzoek vind je terug op Development Research. De Barracuda methode werkt, maar is niet super performant. Unity Mars is dan weer erg ingewikkeld en weinig over te vinden. Morgen wordt hier nog iets verder research naar gedaan maar de Kinect zal waarschijnlijk de doorslag geven.
 
 De kinect zal morgen worden getest. We hebben hiervoor een Kinect 2 en een Windows PC nodig, die we morgen op school mogen afhalen.
 
-Na het coaching moment ging Emile aan de slag met blender en Mixamo, er werd een test scene gemaakt om te zien hoe vlot een blender model gebruikt kan worden in unity. Dit zorgde voor weinig verrassingen aangezien dit redelijk vlot verliep, er moet wel nog een oplossing gevonden worden om de juiste lighting van blender over te kunnen zetten naar unity aangezien unity een eigen meer performante manier heeft voor lighting.
+Na het feedback moment ging Emile aan de slag met blender en Mixamo, er werd een test scene gemaakt om te zien hoe vlot een blender model gebruikt kan worden in unity. Dit zorgde voor weinig verrassingen aangezien dit redelijk vlot verliep, er moet wel nog een oplossing gevonden worden om de juiste lighting van blender over te kunnen zetten naar unity aangezien unity een eigen meer performante manier heeft voor lighting.
 
-Er werd ook onderzoek gedaan naar hoe je een karakter kan riggen, dit is een redelijk moeilijk process waardoor Wouter aanhaalde om Mixamo eens te bekijken. Dit is een adobe software waar je een eigen 3d model kan uploaden om zo automatisch gerigged te worden en uiteindelijk weer te importeren in je blender project. Na een aantal tests lijkt dit wel een goede software om verder te gebruiken, dit zal wel nog afhangen van hoe we de motion capture zullen verbinden met het 3d model.
+Er werd ook onderzoek gedaan naar hoe je een karakter kan riggen, dit is een redelijk moeilijk process waardoor Wouter op het coaching moment aanhaalde om Mixamo eens te bekijken. Dit is een adobe software waar je een eigen 3d model kan uploaden om zo automatisch gerigged te worden en uiteindelijk weer te importeren in je blender project. Na een aantal tests lijkt dit wel een goede software om verder te gebruiken, dit zal wel nog afhangen van hoe we de motion capture zullen verbinden met het 3d model.
