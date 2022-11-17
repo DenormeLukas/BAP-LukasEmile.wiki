@@ -75,3 +75,13 @@ Tot slot werden nog enkele tips meegegeven rond het testen van verschillende opt
 
 Na het coaching gesprek maakten we nog wat afspraken onder elkaar om het gesprek met de klant van morgen voor te bereiden.
 
+# **Woe 16/11**
+
+Met de feedback van onze coach wisten we elk wat ons te doen stond. Lukas zet zich volledig in op het researchen van verschillende body track methodes. De bedoeling was om hier een onderbouwde keuze in te maken om zo een kostenplaatje te kunnen berekenen voor dit project.
+
+Lukas testte vandaag 2 verschillende methoden uit. Unity Mars en Barracuda. Uitgebreid onderzoek vind je terug op Development Research. De Barracuda methode werkt, maar is niet super performant. Unity Mars is dan weer erg ingewikkeld en weinig over te vinden. Morgen wordt hier nog iets verder research naar gedaan maar de Kinect zal waarschijnlijk de doorslag geven.
+
+De kinect zal morgen worden getest. We hebben hiervoor een Kinect 2 en een Windows PC nodig, die we morgen op school mogen afhalen.
+
+Emile maakte enkele eerste experimenten in Blender die dan door Lukas in Unity werden geïmporteerd en getest.
+
