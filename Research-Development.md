@@ -1,4 +1,4 @@
-Om deze applicatie te bouwen ga ik van volgende technologie gebruik maken.
+Hieronder vindt u research over de mogelijke technologie keuzes voor dit project.
 
 # Kinect + Electron
 
