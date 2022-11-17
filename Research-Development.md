@@ -1,4 +1,4 @@
-Hieronder vindt u research over de mogelijke technologie keuzes voor dit project.
+_Hieronder vindt u research over de mogelijke technologie keuzes voor dit project._
 
 # Kinect + Electron
 
