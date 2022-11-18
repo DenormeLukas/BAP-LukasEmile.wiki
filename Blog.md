@@ -54,7 +54,7 @@ Uiteindelijk werd er aan de hand van de verkregen feedback en bedachte oplossing
 
 # **Di 15/11**
 
-We begonnen de dag meet het doorsturen van onze pitchdeck naar de klant ter voorbereiding van ons gesprek morgen. Vandaag stond ook een gesprek met onze coach op de planning, waar we de nodige voorbereidingen voor deden.
+We begonnen de dag met het doorsturen van onze pitchdeck naar de klant ter voorbereiding van ons gesprek morgen. Vandaag stond ook een gesprek met onze coach op de planning, waar we de nodige voorbereidingen voor deden.
 
 Er werden gerichtere design keuzes en onderzoeken gedaan. Hierbij moest de 'ruwe' stijl concreter worden gemaakt. Dit deden we met inspiratiebronnen als "Just Dance" for Kinect. 
 
