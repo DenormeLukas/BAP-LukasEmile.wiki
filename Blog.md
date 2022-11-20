@@ -56,15 +56,6 @@ Uiteindelijk werd er aan de hand van de verkregen feedback en bedachte oplossing
 
 We begonnen de dag met het doorsturen van onze pitchdeck naar de klant ter voorbereiding van ons gesprek morgen. Vandaag stond ook een gesprek met onze coach op de planning, waar we de nodige voorbereidingen voor deden.
 
-Er werden gerichtere design keuzes en onderzoeken gedaan. Hierbij moest de 'ruwe' stijl concreter worden gemaakt. Dit deden we met inspiratiebronnen als "Just Dance" for Kinect. 
-
-Na het nader bepalen van de stijl werd er een flow bedacht. Deze flow moest duiding brengen binnen het project. We maakten een logische flow voor de speler. Deze flow was ons vertrekpunt bij het maken van wireframes. De wireframes brachten dan weer meer duidelijkheid over een mogelijke layout en UI.
-
-Op development vlak werden ook enkele paden bewandeld. Het leek ons logischer om met Unity te werken voor het ontwikkelen van onze game. Er werd dus research gedaan rond Unity en de verschillende mogelijkheden. Er werd gekeken naar allerlei manieren om aan body tracking te doen binnen Unity. Deze worden opgesomd in de Development Research Wiki. 
-
-Met deze informatie gingen we naar het coachingmoment.
-Er werden eerst enkele afspraken gemaakt ivm toekomstige coaching gesprekken, data werd ook vastgelegd.
-
 ### _Coachingmoment:_
 
 Er werd ons duidelijk gemaakt dat we bepaalde materialen of software aan de klant mochten vragen. Dit zal in de toekomst handig zijn voor bepaalde hardware/software
@@ -74,6 +65,11 @@ Wel werd ons aangeraden eerst grondig onderzoek te doen om onze materiaal verzoe
 Tot slot werden nog enkele tips meegegeven rond het testen van verschillende opties en het exploreren van gelijkaardige games/projecten om inspiratie uit te halen.
 
 Na het coaching gesprek maakten we nog wat afspraken onder elkaar om het gesprek met de klant van morgen voor te bereiden.
+
+
+Op development vlak werden enkele paden bewandeld. Het leek logischer om met Unity te werken voor het ontwikkelen van onze game. Er werd dus research gedaan rond Unity en de verschillende mogelijkheden. Er werd gekeken naar allerlei manieren om aan body tracking te doen binnen Unity. Deze worden opgesomd in de Development Research Wiki.
+
+Aan de design kant werd er meer inspiratie opgedaan naar mogelijke stijlen die gebruikt kunnen worden voor het project. Ook het riggen van karakters werd verder onderzocht, dankzij het coaching gesprek kwam Mixamo ter sprake dit is een software van adobe waar je een eigen 3d model kan uploaden om zo automatisch te riggen. Ook werd er een planning opgemaak om zo beter naar de design deliverables van deze week toe te kunnen werken.
 
 # **Woe 16/11**
 
