@@ -86,3 +86,13 @@ De kinect zal morgen worden getest. We hebben hiervoor een Kinect 2 en een Windo
 Na het feedback moment ging Emile aan de slag met blender en Mixamo, er werd een test scene gemaakt om te zien hoe vlot een blender model gebruikt kan worden in unity. Dit zorgde voor weinig verrassingen aangezien dit redelijk vlot verliep, er moet wel nog een oplossing gevonden worden om de juiste lighting van blender over te kunnen zetten naar unity aangezien unity een eigen meer performante manier heeft voor lighting.
 
 Er werd ook onderzoek gedaan naar hoe je een karakter kan riggen, dit is een redelijk moeilijk process waardoor Wouter op het coaching moment aanhaalde om Mixamo eens te bekijken. Dit is een adobe software waar je een eigen 3d model kan uploaden om zo automatisch gerigged te worden en uiteindelijk weer te importeren in je blender project. Na een aantal tests lijkt dit wel een goede software om verder te gebruiken, dit zal wel nog afhangen van hoe we de motion capture zullen verbinden met het 3d model.
+
+# **Do 17/11**
+
+'S ochtends had Lukas Expert consult met Wouter. Hierin werd voornamelijk besproken wat de volgende stappen waren en hoe we die het beste aanpakken, op development vlak. Het werd duidelijker wat er verwacht word van het kostenplaatje en hoe deze het best word onderbouwd.
+
+Om 13u was het dan zover. We mochten de Kinect en Windows PC ophalen. Lukas kon nu de Kinect en daarbijhorende bodytracking testen. Dit gebeurde aan de hand van de Kinect SDK voor Windows en Unity. Eenmaal de Kinect werkte in Kinect Studio was het de opdracht om dit in Unity te krijgen. Dit lukte al vrij snel met een custom Kinect Unity package. 
+
+Het werd al snel duidelijk dat de bodytracking van de Kinect veel nauwkeuriger en performanter is. De keuze was dus gemaakt. Hierover vindt u meer in het Development Research wiki. 
+
+Het lukte echter nog niet om een avatar te besturen met de Kinect, avateering. Dit stond de komende dagen op het programma.
