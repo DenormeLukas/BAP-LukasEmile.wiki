@@ -47,7 +47,7 @@ https://www.stereolabs.com/docs/get-started-with-zed/
 Ik besloot dus om toch met Unity te gaan werken omwille van de vele voordelen op vlak van game-development. Ik moest echter nog het body-track 'probleem' zien op te lossen.
 
 
-# Unity Body Track Research
+## Unity Body Track Research
 
 ### Barracuda
 
