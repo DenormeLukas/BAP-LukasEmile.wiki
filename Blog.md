@@ -96,3 +96,11 @@ Om 13u was het dan zover. We mochten de Kinect en Windows PC ophalen. Lukas kon 
 Het werd al snel duidelijk dat de bodytracking van de Kinect veel nauwkeuriger en performanter is. De keuze was dus gemaakt. Hierover vindt u meer in het Development Research wiki. 
 
 Het lukte echter nog niet om een avatar te besturen met de Kinect, avateering. Dit stond de komende dagen op het programma.
+
+# **Vr 18/11 - Zo 20/11**
+
+Deze dagen zijn gegroepeerd aangezien die voor ons beide gelijk waren.
+Hier werd door Lukas voornamelijk onderzoek gedaan naar avateering. Dit verliep zeer stroef. Er werd geen manier gevonden om een avatar met een Kinect te controleren. Veel demos werden gemaakt en veel blogs werden gelezen. Uiteindelijk kwam Vitrivius naar boven. Een betaalde framework die precies dit probleem voor ons oplost. Dit werd op Zondag 20/11 gekocht en werkende gekregen. We konden het framework niet testen zonder te betalen en hebben dit dus voorgeschoten op hoop van zege. Achteraf gezien een goede keuze.
+
+Op zondagavond is het Lukas gelukt om een karakter te laten besturen met de Kinect. Dit legt een goede basis voor ons project, op zowel development als design vlak.
+
