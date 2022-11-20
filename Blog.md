@@ -93,10 +93,16 @@ Het werd al snel duidelijk dat de bodytracking van de Kinect veel nauwkeuriger e
 
 Het lukte echter nog niet om een avatar te besturen met de Kinect, avateering. Dit stond de komende dagen op het programma.
 
+Er werd ook een design consult gedaan, hier kwam naar voor dat de stijl nog niet helemaal goed zit. Er werd aangeraden om te werken rond een thema die kinderen boeit, na wat brainstormen kwam zo uiteindelijk cowboys vs aliens op tafel. 
+
+De rest van deze dag werden er wat dingen uitgetest op design vlak, vooral het maken van een karakter werd verder onderzocht door het volgen van enkele tutorials over hoe je kan modellen in blender. Ook werd de finale flow van de game opgemaakt deze flow was handig om zo onze content list en wireframes op af te stemmen. Na vandaag hebben we dus een duidelijke mvp die we aan de klant of peers kunnen voorstellen.
+
 # **Vr 18/11 - Zo 20/11**
 
 Deze dagen zijn gegroepeerd aangezien die voor ons beide gelijk waren.
 Hier werd door Lukas voornamelijk onderzoek gedaan naar avateering. Dit verliep zeer stroef. Er werd geen manier gevonden om een avatar met een Kinect te controleren. Veel demos werden gemaakt en veel blogs werden gelezen. Uiteindelijk kwam Vitrivius naar boven. Een betaalde framework die precies dit probleem voor ons oplost. Dit werd op Zondag 20/11 gekocht en werkende gekregen. We konden het framework niet testen zonder te betalen en hebben dit dus voorgeschoten op hoop van zege. Achteraf gezien een goede keuze.
 
 Op zondagavond is het Lukas gelukt om een karakter te laten besturen met de Kinect. Dit legt een goede basis voor ons project, op zowel development als design vlak.
+
+Aan de andere kant werden de design deliverables afgewerkt om ons zo goed mogelijk voor te kunnen bereiden op het volgende pitch moment. Alle schetsen en ideeën werden ordelijk samengebracht in figjam en xd waardoor er een makkelijk overzicht werd gecreëerd zo kon er een style proposition uitgewerkt worden samen met een moodboard, ook de flow werd omgezet naar duidelijke wireframes en een content list.
 
