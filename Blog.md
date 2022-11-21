@@ -106,3 +106,11 @@ Op zondagavond is het Lukas gelukt om een karakter te laten besturen met de Kine
 
 Aan de andere kant werden de design deliverables afgewerkt om ons zo goed mogelijk voor te kunnen bereiden op het volgende pitch moment. Alle schetsen en ideeën werden ordelijk samengebracht in figjam en xd waardoor er een makkelijk overzicht werd gecreëerd zo kon er een style proposition uitgewerkt worden samen met een moodboard, ook de flow werd omgezet naar duidelijke wireframes en een content list.
 
+# **Ma 21/11**
+
+Na dat Lukas de Kinect avateering werkende heeft gekregen. Was het tijd om verdere experimenten te doen. Lukas heeft zich gefocust op de characters. Het is nu mogelijk een avatar te besturen aan de hand van de kinect. Dit gebeurd voorlopig met een character en rig van Vitruvius zelf. Het is de bedoeling dat Emile die characters zelf modelt. Hiervoor moeten we dus uitvogelen hoe de rig en Vitruvius avateering in elkaar zit.
+
+_Dit is een lastige zoektocht met voorlopig nog geen resultaat. _
+
+Verder heeft Lukas nog wat experimenten gedaan rondom collisions. Hier werd duidelijk dat de collisions nog een grotere uitdaging zijn dan verwacht. Het moet namelijk redelijk specifiek zijn op het karakter. 
+Tenslotte werd een Menu screen gemaakt die werkt. Toch een lichtpuntje in een toch wel lastige dag voor Development.
