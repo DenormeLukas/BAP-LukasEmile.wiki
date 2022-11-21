@@ -150,16 +150,24 @@ De volledige lofi wireframes zijn [hier](https://xd.adobe.com/view/b828c073-aada
 
 * MVP
 > Motion capture
+
 > Multiplayer
+
 > Multiple playable characters
+
 > Different difficulties/levels
+
 > High scores
+
 > Leaderboard
+
 > Positive feeback during game
+
 > X amount lives
 
 * Eventuele extra's
 > Customisation
+
 > Vr accessibility
 
 ## Design experiments
