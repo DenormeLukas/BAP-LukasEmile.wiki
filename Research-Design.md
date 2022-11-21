@@ -151,6 +151,8 @@ De volledige lofi wireframes zijn [hier](https://xd.adobe.com/view/b828c073-aada
 
 
 
+
+
 * Blender + unity (scene)
 * blender + mixamo (characters)
 * blender skin modifier with alien
