@@ -138,15 +138,29 @@ Na vorige week was er al een vaag idee over welke content er allemaal in de game
 
 flow van de game
 
-### Wireframes & content list
+### Wireframes
 
 De lofi-wireframes voor het spel werden eerst geschetst op papier om deze daarna in een ordelijke XD file te gieten. Ook de content werd eerst op papier neergeschreven om vervolgens een nette digitale versie er van te maken.
 
 ![lofi wireframes](https://i.pinimg.com/originals/d8/b1/c5/d8b1c58e72e604dfda3a6d3f50584b4e.jpg)
-![content list](https://i.pinimg.com/originals/1e/da/c6/1edac685ca83859b2e066c77f3461b8e.jpg)
 
 De volledige lofi wireframes zijn [hier](https://xd.adobe.com/view/b828c073-aada-407f-9c8e-55d86cd92d0e-ed7b/) te vinden.
 
+### Contentlist
+
+* MVP
+> Motion capture
+> Multiplayer
+> Multiple playable characters
+> Different difficulties/levels
+> High scores
+> Leaderboard
+> Positive feeback during game
+> X amount lives
+
+* Eventuele extra's
+> Customisation
+> Vr accessibility
 
 ## Design experiments
 ### Blender & unity
