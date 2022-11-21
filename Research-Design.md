@@ -156,15 +156,34 @@ Een grote geruststelling was dat de afmetingen goed leken te kloppen bij het ove
 
 ![test scene](https://i.pinimg.com/originals/dc/5e/39/dc5e391ff5767a7f867b9f365d6eedb4.jpg)
 
-Aan de andere kant werd er wel ontdekt dat unity de lichten van blender niet accepteert aangezien unity een eigen lighting systeem heeft om het spel performant te houden. Dit zorgt er wel voor dat de looks van de scene er niet meer hetzelfde uit zien, hier moet nog een oplossing voor gevonden worden.
+Aan de andere kant werd er wel ontdekt dat unity de lichten van blender niet accepteert aangezien unity een eigen lighting systeem heeft om het spel performant te houden. Dit zorgt er wel voor dat de looks van de scene er niet meer hetzelfde uit zien, volgende week wordt hier een oplossing voor gezocht. (baken is een optie)
 
 ![](https://i.pinimg.com/originals/f2/f8/38/f2f8382e12b3d8b272c0a13f96488537.jpg)
 
+### ANT landscape add-on
+Aangezien ons spel plaats neemt op een buitenaardse planeet werd er geëxperimenteerd met de another noise tool [add-on](https://docs.blender.org/manual/en/latest/addons/add_mesh/ant_landscape.html) in blender. Dit is een tool die aan de hand van noise maps een landschap gaat genereren, aan dit landschap kan je dan verschillende dingen zelf veranderen en aanpassen.
 
+![ANT tool](https://i.pinimg.com/originals/76/c9/30/76c93068bc3b77640d11581756367c2e.jpg)
 
-* Blender + unity (scene)
-* blender + mixamo (characters)
-* blender skin modifier with alien
-* 
+Deze tool brengt veel mogelijkheden met zich mee maar er wordt nog getwijfeld of deze binnen de stijl van het spel zal passen.
+
+### Character design
+
+In de game is het mogelijk om te kiezen uit 3 karakters die bij het thema passen namelijk een alien, een space cowboy en een space koe.
+Deze karakters moeten bestuurbaar zijn waardoor ze duidelijke ledematen moeten hebben, daarom werd er besloten om weg te blijven van karakters waarvan de ledematen en proporties niet humanoid lijken.
+
+Aangezien er nog geen eerder ervaring is op het vlak van karakter design werden er een aantal tutorials en technieken opgezocht om karakter design in blender te leren. Uiteindelijk werd er verder geëxperimenteerd met de skin modifier in blender die aan bod kwam in [deze](https://www.youtube.com/watch?v=DAAwy_l4jw4&t=421s) tutorial.
+
+![alientest](https://i.pinimg.com/originals/0b/e6/66/0be666ad5fa3060dc2684777bc2ed231.jpg)
+
+De bedoeling was om een simpel karakter op te bouwen om een eerste ervaring hierin op te doen maar ook om het riggen te kunnen testen.
+Aangezien de karakters bestuurd moeten worden via motion capture moeten ze natuurlijk gerigged worden. Dit is geen makkelijk process waardoor er onderzoek werd gedaan naar de functies van [Mixamo](https://www.mixamo.com/) een adobe software die aangeraden werd door een docent.
+
+Met deze software kun je een eigen 3d model uploaden en automatisch laten riggen, de enige voorwaarden zijn wel dat het karakter duidelijke ledematen heeft en "humanoid" lijkt. Na enkele tests werd deze software met open armen ontvangen, eenmaal je weet hoe je een model moet voorbereiden voor je deze op Mixamo upload is het een heel makkelijke en tijdsbesparende taak.
+
+Er moet wel nog onderzocht worden of deze rigs gebruikt kunnen worden met een Kinect.
+
+![rigged character](https://i.pinimg.com/originals/8c/03/ef/8c03efc11030f6119afbc813ddd5caa9.jpg)
+
 
 
