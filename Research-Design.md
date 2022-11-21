@@ -113,7 +113,7 @@ Dit willen we nabootsen aan de hand van motion tracking, zo kan een bestuurder v
 Tijdens deze week werd de basis gelegd voor de rest van het design in dit project, er werd een thema opgesteld, de stijl werd verfijnd aan de hand van een mood- en styleboard en er werd een logische flow uitgedacht waarop de wireframes en alle content gebaseerd worden.
 
 
-## Thema bepalen en stijl verfijnen.
+## Thema bepalen en stijl verfijnen (style proposition).
 Om de vooropgestelde stijl de kunnen verfijnen werd er besloten om een thema te maken voor het spel, na wat brainstormen werd er gekozen om te gaan voor het thema cowboys vs aliens dit is een metafoor naar een mengeling tussen de oude analoge wereld en de moderne digitale wereld deze metafoor wordt gemaakt omdat de kinderen met onze audiovisuele installatie volledig worden ondergedompeld in de digitale wereld terwijl ze het spel besturen met hun eigen "analoge" lichaam.
 
 ![Moodboard](https://i.pinimg.com/originals/1b/0d/a7/1b0da7f12201156943d53a4fb2db171b.jpg)
@@ -137,16 +137,23 @@ Na vorige week was er al een vaag idee over welke content er allemaal in de game
 
 flow van de game
 
-### Wireframes
+### Wireframes & content list
 
-De lofi-wireframes voor het spel werden eerst geschetst op papier om deze daarna in een ordelijke XD file te gieten.
+De lofi-wireframes voor het spel werden eerst geschetst op papier om deze daarna in een ordelijke XD file te gieten. Ook de content werd eerst op papier neergeschreven om vervolgens een nette digitale versie er van te maken.
+
+![lofi wireframes](https://i.pinimg.com/originals/d8/b1/c5/d8b1c58e72e604dfda3a6d3f50584b4e.jpg)
+![content list](https://i.pinimg.com/originals/1e/da/c6/1edac685ca83859b2e066c77f3461b8e.jpg)
+
+De volledige lofi wireframes zijn [hier](https://xd.adobe.com/view/b828c073-aada-407f-9c8e-55d86cd92d0e-ed7b/) te vinden.
 
 
 
-* Bepalen thema/stijl (mood en styleboard)
-* Opmaken flow content en wireframes
+
+
+
 * Blender + unity (scene)
 * blender + mixamo (characters)
 * blender skin modifier with alien
+* 
 
 
