@@ -130,7 +130,7 @@ Uiteraard wordt er nog steeds gewerkt met afgeronde vormen en karakters zoals te
 
 
 
-## Flow maken, content ordenen en wireframes maken.
+## Flow, content list en wireframes.
 
 Na vorige week was er al een vaag idee over welke content er allemaal in de game aanwezig zou zijn maar om dit volledig op punt te stellen werd er een flow van de game geschetst. Aan de hand van deze flow werden wireframes en een content list opgemaakt, dankzij deze deliverables is er nu een duidelijke MVP voor dit project die we aan de klant of peers kunnen voorstellen.
 ### Flow
