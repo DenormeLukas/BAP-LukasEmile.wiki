@@ -116,10 +116,20 @@ Tijdens deze week werd de basis gelegd voor de rest van het design in dit projec
 ## Thema bepalen en stijl verfijnen.
 Om de vooropgestelde stijl de kunnen verfijnen werd er besloten om een thema te maken voor het spel, na wat brainstormen werd er gekozen om te gaan voor het thema cowboys vs aliens dit is een metafoor naar een mengeling tussen de oude analoge wereld en de moderne digitale wereld deze metafoor wordt gemaakt omdat de kinderen met onze audiovisuele installatie volledig worden ondergedompeld in de digitale wereld terwijl ze het spel besturen met hun eigen "analoge" lichaam.
 
+![Moodboard](https://i.pinimg.com/originals/1b/0d/a7/1b0da7f12201156943d53a4fb2db171b.jpg)
+moodboard
+
 Zoals het thema al aanwijst zal ons spel plaatsnemen in de ruimte, de planeet waar we ons op bevinden heeft wat weg van mars, een droge oranje en stoffige planeet met hier en daar wat cactussen en leuke objecten. In de achtergrond van het spel zien de spelers een achtergrond die de melkweg of andere sterrenstelsels moet voorstellen.
 
 Uiteraard wordt er nog steeds gewerkt met afgeronde vormen en karakters zoals te zien is in het styleboard hieronder.
 ![styleboard](https://i.pinimg.com/originals/d0/f7/7b/d0f77b58147b5cabc955a70c418d5069.jpg)
+styleboard
+
+## Flow maken, content ordenen en wireframes maken.
+
+
+
+
 
 
 
