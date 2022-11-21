@@ -152,10 +152,13 @@ De volledige lofi wireframes zijn [hier](https://xd.adobe.com/view/b828c073-aada
 ### Blender & unity
 Vooraleer er veel wordt gedaan in blender wou ik achterhalen hoe je het beste kan designen voor unity. Aangezien er veel vragen waren zoals blijven de afmeting hetzelfde, worden de looks veranderd en hoe komen de lichten over in unity werd er al snel een eerste test-scene gemaakt. 
 
-Een grote geruststelling was dat de afmetingen goed leken te kloppen bij het overzetten naar unity, aan de andere kant werd er wel ontdekt dat unity de lichten van blender niet accepteert aangezien unity een eigen lighting systeem heeft om het spel performant te houden.
+Een grote geruststelling was dat de afmetingen goed leken te kloppen bij het overzetten naar unity.
 
 ![test scene](https://i.pinimg.com/originals/dc/5e/39/dc5e391ff5767a7f867b9f365d6eedb4.jpg)
 
+Aan de andere kant werd er wel ontdekt dat unity de lichten van blender niet accepteert aangezien unity een eigen lighting systeem heeft om het spel performant te houden. Dit zorgt er wel voor dat de looks van de scene er niet meer hetzelfde uit zien, hier moet nog een oplossing voor gevonden worden.
+
+![](https://i.pinimg.com/originals/f2/f8/38/f2f8382e12b3d8b272c0a13f96488537.jpg)
 
 
 
