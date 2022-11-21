@@ -107,6 +107,7 @@ De pc moet minimum volgende specs hebben.
 
 Tenslotte zou de game worden getoond op een groot scherm of projectie. Dit kan door JEFF geleend worden, deze prijs kunnen zij beter inschatten dan wij dat kunnen.
 
+**_De inschatbare kosten komen (voorlopig) dus op maximum 130 euro._**
 
 
 
