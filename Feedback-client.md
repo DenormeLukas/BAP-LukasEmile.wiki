@@ -33,7 +33,17 @@ Mixed Reality. Zelf iets maken en dan online zien? Personaliseren werkt zeer goe
 Positieve feedback op mixed reality.
 
 # **Feedback week 14/11:**
+Deze week werd de pitch doorgestuurd naar de klant, de slides ontvingen ze via een pdf bestand terwijl Lukas en Emile een video maakten waarin alles duidelijk uitgelegd wordt. 
+
+De bedoeling hiervan was uitleggen van ons concept en alle soorten content die we graag zouden maken. De client was overweldigend positief over het concept en zag dit helemaal zitten. Met het gebruik van mixed reality en motion tracking was de klant enorm blij, ook de opgemaakte design principles hoorden helemaal thuis binnen het JEF project.
+
+Er werd wel gevraagd om verduidelijking bij de opgesomde content. Dit kwam omdat er een onderscheid werd gemaakt tussen de content die onze minimum viable product zou hebben en eventuele extra's. Dit onderscheid was niet duidelijk genoeg waardoor de klant vroeg om dit nog even op te klaren. Om dit te voorkomen wordt de content list van volgende week zo simpel en duidelijk mogelijk gehouden.
+
+Na dit feedback gesprek werd er ook een stuk content geschrapt, automatisch foto's nemen tijdens het spelen van het spel leek geen goed idee aangezien de client wat bezorgd was over de gdpr wetgeving.
+
+Naast het concept voor te stellen werd er ook gesproken over de nodige technische zaken zoals de kinect en een groot tv scherm, de client gaat hiervoor een lijstje opmaken met alle beschikbare items die we kunnen gebruiken.
 
 
 # **Feedback week 21/11:**
+
 
