@@ -114,3 +114,11 @@ _Dit is een lastige zoektocht met voorlopig nog geen resultaat._
 
 Verder heeft Lukas nog wat experimenten gedaan rondom collisions. Hier werd duidelijk dat de collisions nog een grotere uitdaging zijn dan verwacht. Het moet namelijk redelijk specifiek zijn op het karakter. 
 Tenslotte werd een Menu screen gemaakt die werkt. Toch een lichtpuntje in een toch wel lastige dag voor Development.
+
+
+# **Di 22/11**
+
+_Pitches notities_
+
+
+Na de pitches gingen we vol motivatie terug aan de slag. Binnen een tweetal uur had Lukas het avateering probleem opgelost. Het was eindelijk mogelijk om een zelfgemaakt character te besturen met de Kinect! Dit gaf ons een enorme boost en zelfvertrouwen. Het werkt precies zoals verwacht en legt de basis voor de rest van onze game.
