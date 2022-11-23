@@ -115,6 +115,7 @@ _Dit is een lastige zoektocht met voorlopig nog geen resultaat._
 Verder heeft Lukas nog wat experimenten gedaan rondom collisions. Hier werd duidelijk dat de collisions nog een grotere uitdaging zijn dan verwacht. Het moet namelijk redelijk specifiek zijn op het karakter. 
 Tenslotte werd een Menu screen gemaakt die werkt. Toch een lichtpuntje in een toch wel lastige dag voor Development.
 
+Aan de design kant van het project werden alle deliverables verfijnd om zo een gedetailleerde pitch te kunnen brengen voor onze peers en docenten. Deze deliverables werden doorheen vorige week gemaakt maar moesten hier en daar nog wat extra detail krijgen om zo duidelijk mogelijk te pitchen.
 
 # **Di 22/11**
 
@@ -122,3 +123,5 @@ _Pitches notities_
 
 
 Na de pitches gingen we vol motivatie terug aan de slag. Binnen een tweetal uur had Lukas het avateering probleem opgelost. Het was eindelijk mogelijk om een zelfgemaakt character te besturen met de Kinect! Dit gaf ons een enorme boost en zelfvertrouwen. Het werkt precies zoals verwacht en legt de basis voor de rest van onze game.
+
+Aangezien het nu mogelijk is om een custom karakter te besturen met de Kinect ging het design team aan de slag met het maken van een eerste karakter namelijk de space-cow. Zo kunnen we het riggen in Unity volledig gaan testen en eventuele flaws uitpluizen. Het aangemaakte karakter is nog geen final versie maar begint wel al in de buurt te komen, er is wel een mogelijkheid dat dit karakter nog aangepast moet worden wanneer de rigging niet zo vlot verloopt, dit kan komen omdat het karakter niet humanoid genoeg lijk of omdat het model verkeerd in elkaar zit. Het is de bedoeling dat onze komende tests deze week alles wat duidelijker maken.
