@@ -31,3 +31,9 @@ Kan misschien voor ouderen op een andere locatie dan, bij de film zelf.
 
 Mixed Reality. Zelf iets maken en dan online zien? Personaliseren werkt zeer goed.
 Positieve feedback op mixed reality.
+
+# **Feedback week 14/11:**
+
+
+# **Feedback week 21/11:**
+
