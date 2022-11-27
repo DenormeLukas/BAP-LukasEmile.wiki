@@ -125,3 +125,15 @@ _Pitches notities_
 Na de pitches gingen we vol motivatie terug aan de slag. Binnen een tweetal uur had Lukas het avateering probleem opgelost. Het was eindelijk mogelijk om een zelfgemaakt character te besturen met de Kinect! Dit gaf ons een enorme boost en zelfvertrouwen. Het werkt precies zoals verwacht en legt de basis voor de rest van onze game.
 
 Aangezien het nu mogelijk is om een custom karakter te besturen met de Kinect ging het design team aan de slag met het maken van een eerste karakter namelijk de space-cow. Zo kunnen we het riggen in Unity volledig gaan testen en eventuele flaws uitpluizen. Het aangemaakte karakter is nog geen final versie maar begint wel al in de buurt te komen, er is wel een mogelijkheid dat dit karakter nog aangepast moet worden wanneer de rigging niet zo vlot verloopt, dit kan komen omdat het karakter niet humanoid genoeg lijk of omdat het model verkeerd in elkaar zit. Het is de bedoeling dat onze komende tests deze week alles wat duidelijker maken.
+
+# **Woe 23/11**
+
+Tijdens deze ochtend werden er een aantal meetings gedaan, de eerste meeting met onze klant verliep heel vlot. De vooruitgang van het project werd getoond zoals verschillende design experimenten, een style proposition en een technische demo. Hier reageerde de klant enorm positief op, ook het voorstel om een digitaal leaderboard te vervangen met iets analoog vonden ze een leuk idee. 
+
+De meeting met onze project coach verliep ook goed, hier kwam nog eens naar boven dat we best toewerken naar de komende testing deadline en dat we al eens een paar user tests inplannen.
+
+De rest van de dag werd er volop geprobeerd om een eerste custom karakter in het spel te krijgen. Tijdens eerdere tests verliep het riggen veel vlotter dan nu, zo werd er dus heel de dag gesleuteld aan het karakter om deze zo goed mogelijk te riggen en weer te geven in het spel. Na een lange dag komen we stilaan dichterbij maar het karakter gedraagt zich nog niet zo goed in game, hier wordt er morgen verder over nagedacht.
+
+# **Do 24/11**
+
+Deze dag werd er vooral verder geëxperimenteerd met het karakter, het was enorm belangrijk om het karakter juist weer te kunnen geven en te besturen in het spel daarom werd er hier veel tijd aan besteed. Wanneer het karakter eindelijk goed overkwam in de game werd het tijd om het missing texture probleem op te lossen. Na wat zoeken werd het probleem opgelost aan de hand van een uv map en jpg van de texture die meegegeven wordt met unity.
