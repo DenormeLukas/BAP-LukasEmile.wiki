@@ -137,3 +137,5 @@ De rest van de dag werd er volop geprobeerd om een eerste custom karakter in het
 # **Do 24/11**
 
 Deze dag werd er vooral verder geëxperimenteerd met het karakter, het was enorm belangrijk om het karakter juist weer te kunnen geven en te besturen in het spel daarom werd er hier veel tijd aan besteed. Wanneer het karakter eindelijk goed overkwam in de game werd het tijd om het missing texture probleem op te lossen. Na wat zoeken werd het probleem opgelost aan de hand van een uv map en jpg van de texture die meegegeven wordt met unity.
+
+We konden dus de week afsluiten met een bestuurbaar en volledig getextured karakter. Dit gaf ons veel motivatie om verder te werken aan collisions, level design enzovoort.
