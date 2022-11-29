@@ -145,3 +145,7 @@ We konden dus de week afsluiten met een bestuurbaar en volledig getextured karak
 Op deze maandag werd de eerste aanzet gegeven voor een level design, er werd een project gestart in blender om volop aan het experimenteren te gaan. Dankzij vorige experimenten en research kon er gestructureerd gewerkt worden, zo was het al duidelijk dat het landschap zelf opgemaakt zou worden aan de hand van de ANT landscape tool in blender en zaken zoals cactussen konden makkelijk opgebouwd worden met de skin modifier in blender. 
 
 Andere zaken zoals een ufo die is neergestort moeten wel nog steeds handmatig gemaakt worden, hier verliezen we wat tijd aan maar aangezien er gewerkt wordt met simpele vormen is dit ook geen gigantisch probleem.
+
+# **Di 29/11**
+
+Vandaag werd er aan de design kant volop gewerkt aan het level design. Allerlei soorten cactussen, een ufo, stenen etc werden gemaakt om in het level rond te strooien. Na een dagje modellen begin het level toch wel vorm te krijgen, morgen zal er gekeken worden om wat meer textuur toe te voegen aan het landschap. Het is de bedoeling dat deze textuur niet te extreem over komt om nog steeds een afgeronde stijl te behouden maar er moet wel detail genoeg zijn om het level niet "flets" over te laten komen. 
