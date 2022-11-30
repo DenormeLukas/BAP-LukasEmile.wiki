@@ -63,7 +63,8 @@ Een derde ding dat werd afgetoetst bij de klant is het verwijderen van een digit
 Er werd wel voorgesteld om te werken met een analoog leaderboard, dit is een enorm leuk idee waar ons team zeker verder over zal nadenken!
 
 
+# **Feedback week 28/11:**
 
+Tijdens dit feedback moment kwamen er niet veel vragen naar voor, het bap team is goed door aan het werken aan de game terwijl alles ook duidelijk genoeg was voor de werknemers van JEF. Er werden wel wat demo's gegeven zo werd er al een werkend stuk van het spel getoond waar Lukas het karakter bestuurd om enkele muren te ontwijken. Op design vlak werd het level design voorgesteld, hier was de klant enorm tevreden over. De stijl past bij het concept en ze waren erg fan van de "plasticine" look. 
 
-
-
+Na wat demo's werd er aangekondigd dat we volgende week een test zouden uitvoeren bij kinderen van een lagere school, ook dit vonden de mensen van JEF een goed idee. Er werd voorgesteld om op de testing day nog input te verzamelen van de kinderen over bepaalde obstakels die we in het spel kunnen steken aangezien kinderen vaak met leuke, grappige en onnozele ideeën op de proppen komen.
