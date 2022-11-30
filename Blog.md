@@ -146,6 +146,14 @@ Op deze maandag werd de eerste aanzet gegeven voor een level design, er werd een
 
 Andere zaken zoals een ufo die is neergestort moeten wel nog steeds handmatig gemaakt worden, hier verliezen we wat tijd aan maar aangezien er gewerkt wordt met simpele vormen is dit ook geen gigantisch probleem.
 
+Aan de development kant werden meerdere experimenten rond collisions gedaan. De 'Colliders' of 'Hitboxes' moesten het karakter volgen. Als een arm plooide of bewoog diende de collider dezelfde beweging te doen. Dit werd onderzocht aan de hand van vergelijkbare tutorials en werd ook tot een goed einde gebracht.
+
+Eenmaal de collisions werkten werd een demo level gemaakt met kubussen die op de speler afkomen. Dit toonde aan hoe goed de hitboxen werken of waar er nog ruimte was voor progressie.
+
 # **Di 29/11**
 
 Vandaag werd er aan de design kant volop gewerkt aan het level design. Allerlei soorten cactussen, een ufo, stenen etc werden gemaakt om in het level rond te strooien. Na een dagje modellen begin het level toch wel vorm te krijgen, morgen zal er gekeken worden om wat meer textuur toe te voegen aan het landschap. Het is de bedoeling dat deze textuur niet te extreem over komt om nog steeds een afgeronde stijl te behouden maar er moet wel detail genoeg zijn om het level niet "flets" over te laten komen. 
+
+Verder werd binnen development uitbreidingen gemaakt op de demo van gisteren. Er werd getest welke snelheden (waarop de objecten op de speler afkoen) voor bugs zorgden. Zo wisten we onze limieten binnen het spel en de software. Er werd verder ook samengewerkt met de design kant om het nieuwere level en model te importeren. Dit verliep al veel vlotter dan voorheen door onze huidige kennis van textures en imports.
+
+Eenmaal het level was ingeladen in Unity, werden nog enkele lightning experimenten gedaan. 
