@@ -157,3 +157,18 @@ Vandaag werd er aan de design kant volop gewerkt aan het level design. Allerlei 
 Verder werd binnen development uitbreidingen gemaakt op de demo van gisteren. Er werd getest welke snelheden (waarop de objecten op de speler afkoen) voor bugs zorgden. Zo wisten we onze limieten binnen het spel en de software. Er werd verder ook samengewerkt met de design kant om het nieuwere level en model te importeren. Dit verliep al veel vlotter dan voorheen door onze huidige kennis van textures en imports.
 
 Eenmaal het level was ingeladen in Unity, werden nog enkele lightning experimenten gedaan. 
+
+# **Woe 30/11**
+
+Vandaag werd er opnieuw samengezeten met zowel de klant als onze coach. Beide meeting gebeurden in de ochtend. Tijdens ons gesprek met JEF werd als eerste onze stand van zaken meegedeeld. Het voorlopige design werd aan hen voorgesteld als ook een demo van de game. De game heeft al enkele basisfunctionaliteiten die werken en dit wouden we graag meedelen. De klant was hierover erg enthousiast. Verder werden nog wat vragen gesteld in verband met het 'betrekken' van meerdere kinderen tegelijk. Een verdiept verslag kan je vinden onder 'Feedback Client'.
+
+Na het zien van de demo werd ook Emile enthousiast om zelf het spel eens te besturen. Er werd afgesproken op het kot van Lukas om de game eens te spelen en misschien wat bugs te fixen die werden gevonden. Het kan een enorme aanwinst zijn als iemand anders het spel speelt, dan de developer die er constant mee bezig is. Tijdens deze 'demo-sessie' werd opgemerkt dat het springen heel buggy was. Samen kwamen we snel tot een oplossing, met als resultaat een veel beter werkende jump-mechanic.
+
+# **Do 01/12**
+
+Vandaag stonden meerdere meetings met Expert Coaches op de planning. Emile ging bij Frederik op consult om enkele design dingen af te toetsen. Lukas ging dan weer bij Wouter om de stand van zaken te tonen. Hier werd in beide gevallen goeie feedback opgedaan. 
+
+Tenslotte hadden we een gezamelijk bij Cami. Het was een bewuste keuze om samen eens op consult te gaan bij een Research Expert. We zijn van plan om volgende week dinsdag 06/12 een testing-day te gaan doen op een lagere school in Ieper. Hierbij kunnen we ons huidige project/prototype testen op onze doelgroep, wat voor veel inzichten kan zorgen. Dit zou ook een voorsprong zijn voor de testing day van donderdag 08/12. 
+
+Het consult bij Cami was dan ook om deze dag zo goed mogelijk te laten verlopen. We vroegen ons af wat de beste manier was om te testen, welke dingen er zeker getest moeten worden, moeten er nadien al dan niet vragen worden gesteld, etc.
+Cami heeft ons hierbij goed geholpen en een extra idee meegegeven voor het 'betrekken' van meerdere kinderen.
