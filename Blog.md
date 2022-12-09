@@ -168,7 +168,19 @@ Na het zien van de demo werd ook Emile enthousiast om zelf het spel eens te best
 
 Vandaag stonden meerdere meetings met Expert Coaches op de planning. Emile ging bij Frederik op consult om enkele design dingen af te toetsen. Lukas ging dan weer bij Wouter om de stand van zaken te tonen. Hier werd in beide gevallen goeie feedback opgedaan. 
 
-Tenslotte hadden we een gezamelijk bij Cami. Het was een bewuste keuze om samen eens op consult te gaan bij een Research Expert. We zijn van plan om volgende week dinsdag 06/12 een testing-day te gaan doen op een lagere school in Ieper. Hierbij kunnen we ons huidige project/prototype testen op onze doelgroep, wat voor veel inzichten kan zorgen. Dit zou ook een voorsprong zijn voor de testing day van donderdag 08/12. 
+Tenslotte hadden we een gezamenlijk consult bij Cami. Het was een bewuste keuze om samen eens op consult te gaan bij een Research Expert. We zijn van plan om volgende week dinsdag 06/12 een testing-day te gaan doen op een lagere school in Ieper. Hierbij kunnen we ons huidige project/prototype testen op onze doelgroep, wat voor veel inzichten kan zorgen. Dit zou ook een voorsprong zijn voor de testing day van donderdag 08/12. 
 
 Het consult bij Cami was dan ook om deze dag zo goed mogelijk te laten verlopen. We vroegen ons af wat de beste manier was om te testen, welke dingen er zeker getest moeten worden, moeten er nadien al dan niet vragen worden gesteld, etc.
 Cami heeft ons hierbij goed geholpen en een extra idee meegegeven voor het 'betrekken' van meerdere kinderen.
+
+# **Vr 02/12 - zo 04/12**
+Dit weekend werd benut om de testdag bij Basisschool De Mote optimaal voor te bereiden. Zo werd er een testing document opgesteld met allerlei info over het spel maar ook verschillende vragen die beantwoord moesten worden. Om het spel optimaal af te kunnen toetsen bij de doelgroep werd er dit weekend veel tijd geïnvesteerd in het optimaliseren van de game, flow en wireframes.
+
+# **Ma 05/12**
+
+Deze maandag stond volledig in het teken van de testing day, Lukas zorgde ervoor dat de singleplayer mode van het spel volledig klaar was om te testen terwijl Emile het testdocument en verschillende assets voor de onboarding afwerkte. 
+
+Deze dag werd er ook een moment ingepland om het spel zelf te testen en troubleshooten, hiervoor maakten we een proefopstelling op school en werden er verschillende mensen gevraagd om te testen. Op deze manier konden we nog een aantal bugs uit het spel halen voor de testdag met ons doelpubliek.
+
+# **Di 06/12**
+
