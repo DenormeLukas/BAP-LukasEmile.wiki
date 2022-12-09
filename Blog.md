@@ -190,4 +190,13 @@ Dankzij het testen kwamen er nog heel wat zaken aan het licht die veranderd moet
 
 Na de test werden alle insights ordelijk opgelijst in een Figjam file waardoor Emile heel vlot alle insights kon onderscheiden, sorteren en omvormen in werkpunten. 
 
-# **Wo 06/12**
+# **Wo 07/12**
+
+Op woensdag werden er weer meetings ingepland met de klant en coach, bij de klant werd er een korte update gegeven over hoe ver we staan met het spel samen met een kleine demo. Ook werden er nog wat vragen gesteld over enkele praktische zaken zoals het aankopen van een Kinect.
+
+Tijdens de meeting met onze coach werden er vragen gesteld over de testing day op campus om ons zo optimaal voor te kunnen bereiden op deze dag.
+
+De rest van de dag ging het development team aan de slag om het singleplayer spel volledig klaar te krijgen voor de komende tests maar ook om alle feedback uit de user group testing toe te voegen en aan te passen in het spel.
+
+Beide teams werkten de volledige dag om hun deliverables 100% op punt te krijgen aangezien dit belangrijke zaken zijn voor het testen en showcasen.
+
