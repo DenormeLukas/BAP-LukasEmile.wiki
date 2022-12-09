@@ -184,3 +184,10 @@ Deze dag werd er ook een moment ingepland om het spel zelf te testen en troubles
 
 # **Di 06/12**
 
+Op dinsdag werd het spel getest op het doelpubliek, dit werd gedaan door een moment in te plannen bij een basisschool. Er werden 2 testgroepen gemaakt, 1 groep kreeg in het begin geen uitleg over het spel om te zien hoe comfortabel de kinderen zijn in het navigeren en spelen van het spel. Dit ging zodanig goed dat de 2de testgroep ook geen uitleg nodig had voor het aanvangen van de test. 
+
+Dankzij het testen kwamen er nog heel wat zaken aan het licht die veranderd moeten worden in het spel, de kinderen gaven ook nog wat leuke ideeën die we misschien in het spel kunnen implementeren.
+
+Na de test werden alle insights ordelijk opgelijst in een Figjam file waardoor Emile heel vlot alle insights kon onderscheiden, sorteren en omvormen in werkpunten. 
+
+# **Wo 06/12**
