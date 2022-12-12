@@ -200,3 +200,25 @@ De rest van de dag ging het development team aan de slag om het singleplayer spe
 
 Beide teams werkten de volledige dag om hun deliverables 100% op punt te krijgen aangezien dit belangrijke zaken zijn voor het testen en showcasen.
 
+# **Do 08/12**
+
+Op donderdag was het eindelijk tijd voor het lang geanticipeerde testmoment! We konden de dag vol motivatie beginnen dankzij het vele werk die de laatste dagen gedaan werd. Ook het eerdere testmoment met het doelpubliek deze week was een enorme boost in zelfvertrouwen.
+
+Dit zelfvertrouwen en vele werk reflecteerde zich ook in het resultaat van de testdag, de uitgevoerde testen gingen enorm vlot zonder enige problemen. Hier en daar werden er wel nog insights verworven die we zeker meenemen in de komende fase van het project.
+
+Na een voormiddag testen besloten we om een verdiende rustdag in te lassen.
+
+
+# **Vr-Zo 09/12-11/12**
+
+Tijdens het weekend werden de laatste finishing touches aan het level uitgevoerd. Zo werden er nog een aantal models gemaakt zoals de windmolen, barrel en Kisten. Deze worden in de scene gezet maar ook gebruikt als obstakel in het spel. Nu het level nagenoeg helemaal klaar is kan er komende week volop gewerkt worden aan de UI, karakters, en installatie.
+
+DEV HIER
+
+# **Ma 12/12**
+
+Vandaag werd er samen volop gewerkt rond het level design in Unity, na het testen was er nog ontevredenheid over hoe het spel er uit ziet in Unity. Daarom werd er vandaag veel tijd besteed aan het verkrijgen van de juiste look en feel, dit werd gedaan aan de hand van uv mapping en baken. 
+
+Ook het gebruik van verschillende lichten in unity en skyboxes hielp om de scene zo dicht mogelijk bij het origineel te krijgen. Na een hele dag zwoegen werd er wel beseft dat het design in unity nooit 100% overeen kan komen met dat van blender.
+
+Op development vlak werd er ook nog gewerkt aan het random spawnen van objecten, zo is heeft ieder spel een andere volgorde van obstakels waardoor het spel niet repetitief overkomt.
