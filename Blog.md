@@ -213,7 +213,7 @@ Na een voormiddag testen besloten we om een verdiende rustdag in te lassen.
 
 Tijdens het weekend werden de laatste finishing touches aan het level uitgevoerd. Zo werden er nog een aantal models gemaakt zoals de windmolen, barrel en Kisten. Deze worden in de scene gezet maar ook gebruikt als obstakel in het spel. Nu het level nagenoeg helemaal klaar is kan er komende week volop gewerkt worden aan de UI, karakters, en installatie.
 
-DEV HIER
+Aan de development kant werd gewerkt aan de opmerkingen van de testing-day. Het kwam naarboven dat het level hetzelfde was, waardoor je het dus kon vanbuiten leren. Dit werd veranderd naar een random spawning systeem, waardoor het level dus niet meer voorspelbaar was, dit werkt nog niet volledig. Ook werd nog verder geexperimenteerd rond lightning, dit klopte nog steeds niet in vergelijking met Blender.
 
 # **Ma 12/12**
 
@@ -221,4 +221,4 @@ Vandaag werd er samen volop gewerkt rond het level design in Unity, na het teste
 
 Ook het gebruik van verschillende lichten in unity en skyboxes hielp om de scene zo dicht mogelijk bij het origineel te krijgen. Na een hele dag zwoegen werd er wel beseft dat het design in unity nooit 100% overeen kan komen met dat van blender.
 
-Op development vlak werd er ook nog gewerkt aan het random spawnen van objecten, zo is heeft ieder spel een andere volgorde van obstakels waardoor het spel niet repetitief overkomt.
+Op development vlak werd er ook nog gewerkt aan het random spawnen van objecten, zo heeft ieder spel een andere volgorde van obstakels waardoor het spel niet repetitief overkomt.
