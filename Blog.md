@@ -222,3 +222,31 @@ Vandaag werd er samen volop gewerkt rond het level design in Unity, na het teste
 Ook het gebruik van verschillende lichten in unity en skyboxes hielp om de scene zo dicht mogelijk bij het origineel te krijgen. Na een hele dag zwoegen werd er wel beseft dat het design in unity nooit 100% overeen kan komen met dat van blender.
 
 Op development vlak werd er ook nog gewerkt aan het random spawnen van objecten, zo heeft ieder spel een andere volgorde van obstakels waardoor het spel niet repetitief overkomt.
+
+# **Di 13/12**
+
+Na het verfijnen van de looks in unity en het baken van een aantal assets was het tijd om de andere karakters te beginnen ontwerpen. Aan de design kant werd er deze dag dus volop gewerkt aan de karakters, deze werden op dezelfde manier opgebouwd (skin, mirror en subdevision modifiers).
+
+DEVELOPMENT HIER
+
+# **Woe 14/12**
+
+Na het maken van de extra karakters moesten deze ook een rig krijgen, daarom stond deze dag Mixamo centraal. Na heel wat trial en error waren de nieuwe models eindelijk gebruiksklaar voor het spel. Deze karakters werden ook gebaked om de looks zo veel mogelijk hetzelfde te kunnen houden in Unity.
+
+DEVELOPMENT HIER
+
+# **Do 15/12**
+
+Vandaag werd er aan de design kant vooral gewerkt aan de UI en de overige deliverables. Aangezien het eind van het project stilletjes aan in zicht komt is er hier niet veel nieuws over te vertellen.
+
+DEVELOPMENT HIER
+
+# **Vr-Zo 16/12-18/12**
+
+Tijdens het weekend werd de aanzet gegeven voor de Behance file, dit is een belangrijke deliverable aangezien we met de Behance pagina een mooi overzicht moeten creëeren over het volledige project.
+
+DEV HIER
+
+Er werd ook samen gewerkt aan de slides en tekst voor de komende testpresentatie
+
+
