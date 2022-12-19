@@ -72,3 +72,9 @@ Na wat demo's werd er aangekondigd dat we volgende week een test zouden uitvoere
 # **Feedback week 05/12:**
 
 Deze week werd er weer samengezeten met de klant, dit voornamelijk om een update en demo te geven aan het JEF team maar ook om de bevindingen van het afgelopen testmoment toe te lichten. Er werden ook enkele praktische vragen gesteld omtrent het aankopen van een whiteboard en kinect voor het festival.
+
+# **Feedback week 12/12:**
+
+Deze week werd het laatste feedback moment afgezegd door ziekte van de JEF werknemers. Er werden wel enkele mails gestuurd met nog wat bijkomende vragen. Zo werd er gevraagd wat de maximum prijs is voor een whiteboard aangezien deze heel duur zijn, dankzij deze vraag kwam het idee van een krijtbord naar boven. 
+
+Ook het gebruik van witte schilder overalls werd besproken, dit vonden de werknemers van JEF een heel goede oplossing voor het "zwarte kleren probleem" (kinect kan soms gene lichaam vinden wanneer er zwarte kledij wordt gedragen.)
