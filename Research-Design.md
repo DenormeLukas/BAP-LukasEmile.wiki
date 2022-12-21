@@ -214,3 +214,38 @@ Om ons optimaal voor te bereiden op de testdag werd er besloten om onze game af 
 
 ![testing doc](https://i.pinimg.com/564x/69/e0/0d/69e00df93d411dc472bf44b6c0da0d08.jpg)
 
+
+De kinderen werden in 2 groepen opgedeeld, 1 groep kreeg nagenoeg geen uitleg over het spel en de besturing, dit was om te zien waar er grote problemen waren in de flow van het spel.
+
+Tot grote verrassing ging dit zodanig vlot dat de 2de testgroep ook geen uitleg nodig had om hun makkelijk te kunnen navigeren en het spel te begrijpen.
+
+Het opgestelde document was enorm handig bij het observeren van de test.
+
+![testing kids](https://i.pinimg.com/564x/0f/c1/2c/0fc12c5e85afd9830bde26452bd6d839.jpg)
+
+Na iedere test werden alle notities ordelijk gegroepeerd in een figjam file. Zo werd het mogelijk om op een overzichtelijke manier alle info te overlopen waarna er insights en oplossingen werden opgesteld.
+
+[figjam file](https://www.figma.com/file/lyIehFodq1BcmwnX9nf974/testmoment?node-id=0%3A1&t=Lb7LKk0OvVkQYgdA-1)
+
+De meeste zaken die aangepast worden voor komende testing day zijn vooral technische zaken zoals het afbakenen van een speelzone, het level rapper laten gaan over tijd, springen op punt stellen, objecten variëren etc.
+
+
+## devine testing day
+
+Dankzij het eerste testmoment met het doelpubliek was het team goed voorbereid op de campus testing day. Het aangepaste spel kon vol vertrouwen geshowcased worden waardoor leerlingen en docenten het spel vlot konden uitproberen.
+
+Tijdens deze testdag kwam er ook nog heel wat nuttige feedback naar voor.
+
+De voornaamste feedback was op het vlak van ui en onboarding, zo was er iets te veel tekst aanwezig, op sommige pagina’s was de hiërarchie zoek, sommige teksten konden perfect vervangen worden door symbolen etc.
+
+![tested changes](https://i.pinimg.com/564x/6b/d1/78/6bd178373be2cdadc410ef249bd1c5d2.jpg)
+
+## final user test
+
+Aangezien de laatste test heel dicht bij de deadline ligt was er geen tijd meer om nog eens een testdag te organiseren bij een basisschool. Daarom werd er besloten om nog een laatste test uit te voeren bij verschillende jonge familieleden.
+
+Na deze test werden de puntjes nog op de I gezet zoals het toevoegen van een extra scherm om duidelijk te maken dat spelers van teams elkaar moeten afwisselen.
+
+## Testresults FigJam
+
+[Testing Figjam](https://www.figma.com/file/lyIehFodq1BcmwnX9nf974/testmoment?node-id=0%3A1&t=Lb7LKk0OvVkQYgdA-1)
