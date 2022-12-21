@@ -208,4 +208,9 @@ Er moet wel nog onderzocht worden of deze rigs gebruikt kunnen worden met een Ki
 ![rigged character](https://i.pinimg.com/originals/8c/03/ef/8c03efc11030f6119afbc813ddd5caa9.jpg)
 
 
+## user testing
+
+Om ons optimaal voor te bereiden op de testdag werd er besloten om onze game af te toetsen bij ons doelpubliek.  Hiervoor werd er een moment vrij gemaakt bij Basisschool De Mote waar er enkele leerlingen het voorlopige spel mochten uitproberen. Voor deze test werd er een testing document opgemaakt waar alle nodige info en vragen opgelijst werden.
+
+![testing doc](https://i.pinimg.com/564x/69/e0/0d/69e00df93d411dc472bf44b6c0da0d08.jpg)
 
